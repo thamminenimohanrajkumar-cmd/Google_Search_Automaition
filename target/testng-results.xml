@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-09T11:47:12 IST" name="MultiBrowserSuite" finished-at="2026-06-09T11:47:40 IST" duration-ms="28406">
+    <groups>
+    </groups>
+    <test started-at="2026-06-09T11:47:12 IST" name="GoogleSearch" finished-at="2026-06-09T11:47:40 IST" duration-ms="28406">
+      <class name="com.selenium.miniproject.GoogleSearch">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.selenium.miniproject.GoogleSearch@6302bbb1]" started-at="2026-06-09T11:47:12 IST" name="setUp" finished-at="2026-06-09T11:47:22 IST" duration-ms="9586" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="testLinksCount()[pri:1, instance:com.selenium.miniproject.GoogleSearch@6302bbb1]" started-at="2026-06-09T11:47:22 IST" name="testLinksCount" finished-at="2026-06-09T11:47:22 IST" duration-ms="52" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testLinksCount -->
+        <test-method is-config="true" signature="assertAllSoftly()[pri:0, instance:com.selenium.miniproject.GoogleSearch@6302bbb1]" started-at="2026-06-09T11:47:22 IST" name="assertAllSoftly" finished-at="2026-06-09T11:47:22 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- assertAllSoftly -->
+        <test-method signature="testSearchAndSuggestions()[pri:2, instance:com.selenium.miniproject.GoogleSearch@6302bbb1]" started-at="2026-06-09T11:47:22 IST" name="testSearchAndSuggestions" finished-at="2026-06-09T11:47:28 IST" duration-ms="6268" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testSearchAndSuggestions -->
+        <test-method is-config="true" signature="assertAllSoftly()[pri:0, instance:com.selenium.miniproject.GoogleSearch@6302bbb1]" started-at="2026-06-09T11:47:28 IST" name="assertAllSoftly" finished-at="2026-06-09T11:47:28 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- assertAllSoftly -->
+        <test-method signature="testAllTab()[pri:3, instance:com.selenium.miniproject.GoogleSearch@6302bbb1]" started-at="2026-06-09T11:47:28 IST" name="testAllTab" finished-at="2026-06-09T11:47:29 IST" duration-ms="849" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testAllTab -->
+        <test-method is-config="true" signature="assertAllSoftly()[pri:0, instance:com.selenium.miniproject.GoogleSearch@6302bbb1]" started-at="2026-06-09T11:47:29 IST" name="assertAllSoftly" finished-at="2026-06-09T11:47:29 IST" duration-ms="5" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- assertAllSoftly -->
+        <test-method signature="testImagesTab()[pri:4, instance:com.selenium.miniproject.GoogleSearch@6302bbb1]" started-at="2026-06-09T11:47:29 IST" name="testImagesTab" finished-at="2026-06-09T11:47:33 IST" duration-ms="4059" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testImagesTab -->
+        <test-method signature="testNewsTab()[pri:5, instance:com.selenium.miniproject.GoogleSearch@6302bbb1]" started-at="2026-06-09T11:47:33 IST" name="testNewsTab" finished-at="2026-06-09T11:47:37 IST" duration-ms="4167" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testNewsTab -->
+        <test-method is-config="true" signature="assertAllSoftly()[pri:0, instance:com.selenium.miniproject.GoogleSearch@6302bbb1]" started-at="2026-06-09T11:47:33 IST" name="assertAllSoftly" finished-at="2026-06-09T11:47:33 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- assertAllSoftly -->
+        <test-method is-config="true" signature="assertAllSoftly()[pri:0, instance:com.selenium.miniproject.GoogleSearch@6302bbb1]" started-at="2026-06-09T11:47:37 IST" name="assertAllSoftly" finished-at="2026-06-09T11:47:37 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- assertAllSoftly -->
+        <test-method signature="testVideosTab()[pri:6, instance:com.selenium.miniproject.GoogleSearch@6302bbb1]" started-at="2026-06-09T11:47:37 IST" name="testVideosTab" finished-at="2026-06-09T11:47:39 IST" duration-ms="2005" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testVideosTab -->
+        <test-method is-config="true" signature="assertAllSoftly()[pri:0, instance:com.selenium.miniproject.GoogleSearch@6302bbb1]" started-at="2026-06-09T11:47:39 IST" name="assertAllSoftly" finished-at="2026-06-09T11:47:39 IST" duration-ms="2" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <message>
+              <![CDATA[The following asserts failed:
+Expected: All, Found: Videos expected [true] but found [false]]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError: The following asserts failed:
+Expected: All, Found: Videos expected [true] but found [false]
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:46)
+at org.testng.asserts.SoftAssert.assertAll(SoftAssert.java:30)
+at com.selenium.miniproject.GoogleSearch.assertAllSoftly(GoogleSearch.java:87)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:846)
+at org.testng.internal.invokers.TestInvoker.runAfterConfigurations(TestInvoker.java:815)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:791)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:1005)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:744)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+at org.testng.TestNG.runSuites(TestNG.java:1112)
+at org.testng.TestNG.run(TestNG.java:1079)
+at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:65)
+at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:105)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- assertAllSoftly -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.selenium.miniproject.GoogleSearch@6302bbb1]" started-at="2026-06-09T11:47:39 IST" name="tearDown" finished-at="2026-06-09T11:47:40 IST" duration-ms="1275" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- com.selenium.miniproject.GoogleSearch -->
+    </test> <!-- GoogleSearch -->
+  </suite> <!-- MultiBrowserSuite -->
+</testng-results>
